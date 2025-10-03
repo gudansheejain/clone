@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webdev Social UI</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+<body class="has-fixed-navbar">
+  <!-- Navbar -->
+  <nav>
+    <div class="container">
+      <div class="flex items-center space-x-2">
+        <img src="https://static.vecteezy.com/system/resources/previews/012/660/862/original/linkedin-logo-on-transparent-isolated-background-free-vector.jpg" alt="Logo" class="h-6" />
+        <input type="text" placeholder="Search" />
+      </div>
+      <div class="nav-actions">
+        <button>Home</button>
+        <button>My Network</button>
+        <button>Jobs</button>
+        <button>Messaging</button>
+        <button>Me</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="container page-grid">
+    <!-- Left Sidebar -->
+    <aside class="card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.nXNnvPz6EaTpl2PzcSre-AHaHa?pid=Api&P=0&h=180" alt="User" class="avatar" />
+      <h3>John Doe</h3>
+      <p>Web Developer</p>
+    </aside>
+
+    <!-- Feed -->
+    <main class="feed">
+      <div class="create-post card">
+        <input type="text" placeholder="Start a post" />
+      </div>
+
+      <!-- Example Post -->
+      <div class="post card">
+        <div class="post-head">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.EA1f271fdFhXXJ9JpYf0sgHaHa?pid=Api&P=0&h=180" alt="User" />
+          <div>
+            <p class="font-semibold">Jane Smith</p>
+            <p class="text-sm text-gray-500">2h ago</p>
+          </div>
+        </div>
+        <p class="mt-2">Excited to share my latest project! 🚀</p>
+        <div class="post-actions">
+          <button>Like</button>
+          <button>Comment</button>
+          <button>Share</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Right Sidebar -->
+    <aside>
+      <div class="card">
+        <h4 class="font-semibold mb-2">People you may know</h4>
+        <div class="suggest-item">
+          <div class="left">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.mUPO1w3bKYQ9uuTGg-hG0QHaHa?pid=Api&P=0&h=180" alt="Alex" />
+            <p class="text-sm">Alex Johnson</p>
+          </div>
+          <button>Connect</button>
+        </div>
+      </div>
+
+      <div class="profile-card card mt-4">
+        <img class="avatar-lg" src="https://tse4.mm.bing.net/th/id/OIP.nXNnvPz6EaTpl2PzcSre-AHaHa?pid=Api&P=0&h=180" alt="User" />
+        <div>
+          <h2>John Doe</h2>
+          <p>Frontend Developer at XYZ</p>
+          <p class="text-sm text-gray-500">San Francisco, CA • 500+ connections</p>
+          <hr />
+          <button class="btn btn-primary">Edit Profile</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Extended Profile Section -->
+  <div class="container mt-4">
+    <div class="card">
+      <div class="flex items-center space-x-4">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.nXNnvPz6EaTpl2PzcSre-AHaHa?pid=Api&P=0&h=180" class="avatar-lg" alt="User" />
+        <div>
+          <h2 class="font-bold">John Doe</h2>
+          <p class="text-sm">Frontend Developer at XYZ</p>
+          <p class="text-sm text-gray-500">San Francisco, CA • 500+ connections</p>
+        </div>
+      </div>
+      <hr class="my-4" />
+      <div>
+        <h3 class="font-semibold text-lg">About</h3>
+        <p class="mt-2">Passionate developer with 5+ years of experience...</p>
+      </div>
+
+      <div class="mt-6">
+        <h3 class="font-semibold text-lg">Experience</h3>
+        <ul class="mt-2 space-y-2">
+          <li>
+            <p class="font-semibold">Senior Frontend Developer</p>
+            <p class="text-sm text-gray-500">XYZ Corp • 2020 - Present</p>
+            <p class="text-sm">Building scalable UI components...</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
